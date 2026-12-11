@@ -1,0 +1,12 @@
+.site-header { background: linear-gradient(135deg, #1f2937, #b45309 120%); }
+.site-header .navbar-brand span { color: #fbbf24; }
+.site-header .navbar-text { color: #d1d5db; }
+.search-box { max-width: 820px; margin: auto; }
+body { background: #f8f5f0; }
+.meal-card { border: 0; border-radius: 16px; overflow: hidden; box-shadow: 0 6px 18px rgba(0,0,0,.1); transition: transform .25s; }
+.meal-card:hover { transform: translateY(-5px); }
+.meal-card img { height: 230px; object-fit: cover; }
+.meal-id { font-size: .8rem; }
+.instructions { max-height: 150px; overflow-y: auto; white-space: pre-line; font-size: .9rem; color: #4b5563; }
+.site-footer { background: #1f2937; color: #9ca3af; }
+.site-footer a { color: #fbbf24; }
