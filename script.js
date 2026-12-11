@@ -44,3 +44,23 @@ function display(data) {
   shownCount = wanted;
   updateMessage();
 }
+function addMeals(start, end) {
+  var oldcontent = document.getElementById("showarea");
+  for (var i = start + 1; i <= end; i = i + 1) {
+    var meal = allMeals[i - 1];
+    var newdiv = document.createElement("div");
+    newdiv.classList.add("col-md-6", "col-lg-4");
+    newdiv.innerHTML = `
+      <div class="meal-card">
+        <img src="${meal.strMealThumb}" alt="${meal.strMeal}">
+        <div class="body">
+          <p class="mb-1"><b>Meal ID:</b> ${meal.idMeal}</p>
+          <p class="mb-1"><b>Meal name:</b> ${meal.strMeal}</p>
+          <p class="mb-2"><b>Meal title:</b> ${meal.strMeal} (${meal.strCategory}, ${meal.strArea})</p>
+          <p class="mb-1"><b>Cooking instruction:</b></p>
+          <div class="instructions">${meal.strInstructions}</div>
+        </div>
+      </div>`;
+    oldcontent.appendChild(newdiv);
+  }
+}
