@@ -14,3 +14,19 @@
       <p class="mb-0">Search any dish and read how to cook it.</p>
     </div>
 </header>
+ <main class="container flex-grow-1 py-4">
+    <div class="row g-3 align-items-end search-box p-3 mb-4">
+      <div class="col-md-5">
+        <label for="mealbox" class="form-label">Meal / food title</label>
+        <input type="text" id="mealbox" class="form-control" placeholder="e.g. chicken">
+      </div>
+      <div class="col-md-3">
+        <label for="countbox" class="form-label">How many results to show?</label>
+        <input type="number" id="countbox" class="form-control" min="1" value="3">
+      </div>
+      <div class="col-md-4 d-flex gap-2">
+        <button class="btn btn-brand flex-fill" onclick="connect()">Search meal</button>
+        <button id="showAllBtn" class="btn btn-outline-dark flex-fill" onclick="showAll()" disabled>SHOW ALL</button>
+      </div>
+    </div>
+    
